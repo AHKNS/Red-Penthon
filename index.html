@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./tailwind.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body class="overflow-x-hidden">
+    <header class="w-full max-w-full bg-black text-white font-sans sm:flex sm:h-16 ">
+            <div class="logo w-full flex justify-between items-center px-4"><img class="w-40 sm:w52 max-w-[70%] h-auto" src="/img/logo.png" alt="logo"> 
+            <div id="callNavBar" class="show text-5xl sm:hidden">=</div>
+            </div>
+
+            <div id="navBar" class="hidden sm:flex sm:flex-1 sm:justify-center">
+                <ul class="flex flex-col sm:flex-row gap-2 mx-auto text-center sm:gap-7 sm:justify-center sm:items-center sm:text-1xl sm:pr-9 lg:pr-20">
+                    <li><a class="font-bold border-red-700  hover:border-b-8" href="">HOME</a></li>
+                    <li><a class="font-bold border-red-700  hover:border-b-8" href="">ABOUT</a></li>
+                    <li><a class="font-bold border-red-700  hover:border-b-8" href="">CONTACTS</a></li>
+                </ul>
+            </div>
+            <div  class="search hidden sm:flex sm:items-center sm:text-1xl sm:gap-4 sm:px-3">
+                <form class="flex justify-center items-center border-2 border-red-700" method="get" action="#">
+                    <input type="search" placeholder="Search" class="hidden h-8 w-56 md:inline-block bg-black px-2 text-white placeholder:text-red-500 focus:outline-none">
+                    <button class="cursor-pointer" type="submit" aria-label="Search">🔎</button>
+                </form>
+                <button class="cursor-pointer">🔔</button>
+            </div>
+    </header>
+
+    <main class="flex-1 ">
+        <!-- hero -->
+         <div class="hero md:grid md:grid-cols-[60%_40%] md:grid-rows-1 bg-gradient-to-br from-black via-red-800 to-black">
+                <div>
+                    <div  class="pt-6 pl-5  h-96 md:h-auto flex flex-col gap-2 md:gap-4 ">
+                       <div class="hidings text-white"> 
+                           <p  class="text-red-500">--- WELCOME TO THE DARK SIDE</p>
+                           <h1 class="text-5xl md:text-6xl font-bold  font-sans"> <i>SHADOWS <br> OBEY THE <br> <span class="text-red-600">BLOOD</span></i>  </h1>
+                           <p class="font-thin  font-sans">This is not just a fan page. This is a loyalty. <br> A code. A movement in the dark.</p>
+                       </div>
+                       <form class="form flex flex-col gap-2 " action="#" method="post">
+                        <input class="bg-black text-white placeholder:text-red-500 focus:bg-black focus:placeholder:text-red-500 focus:outline-none border-2 border-red-500 w-1/2 px-2" type="text" name="name" required placeholder="Enter your name">
+                        <button type="submit" class="text-white cursor-pointer bg-red-500 p-1 rounded-md w-[50%]">Join The Shadow --> </button>
+                        <div class="dis">
+                            <p class="text-[15px] text-white">No noise. Only those who stay loyal.</p>
+                        </div>
+                       </form>
+                    </div>
+                </div>
+             <div class="hidden md:inline">
+                 <img class="md:h-auto bg-cover" src="./img/3.png" alt="">
+             </div>
+         </div>
+
+        <!-- article -->
+
+        <div class="grid grid-cols-1 grid-rows-3 lg:grid-cols-3 lg:grid-rows-1 bg-slate-950 text-white gap-5 pt-4">
+            <div class=" pl-3 border border-red-500 m-3 rounded-md bg-gradient-to-bl from-red-700 via-black to-red-800">
+                
+                <div class="flex justify-between items-center px-3 pt-3">
+                    <img class="h-20 " src="./img/1.png" alt="penthon">
+                    <h2 class="text-5xl font-bold text-black"> <i>01</i></h2>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                    <h2 class="text-3xl font-bold">Panther</h2>
+                    <p>
+                        Strength. Silence. Instinct. The spirit that moves unseen and strikes without warning.
+                    </p>
+                    <a class="text-red-400" href="">Explore Panther -></a>
+                </div>
+            </div>
+
+
+            <div  class=" pl-3 border border-red-500 m-3 rounded-md bg-gradient-to-bl from-red-700 via-black to-red-800">
+                <div class="flex justify-between items-center px-3 pt-3">
+                    <img class="h-20 " src="./img/2.png" alt="Hacker">
+                    <h2 class="text-5xl font-bold text-black"><i>02</i></h2>
+                </div>
+                
+                <div  class="flex flex-col gap-2" >
+                    <h2 class="text-3xl font-bold">Hacker</h2>
+                    <p class="text-[15px]">
+                        Code is power. Anonymity is freedom. We see what  others hide - and we never forget.
+                    </p>
+                    <a class="text-red-400" href="">Explore Hacker -></a>
+                </div>
+            </div>
+
+
+            <div  class=" pl-3 border border-red-500 m-3 rounded-md bg-gradient-to-bl from-red-700 via-black to-red-800">
+                <div class="flex justify-between items-center px-3 pt-3">
+                    <img class="h-20 " src="./img/4.png" alt="Music">
+                    <h2 class="text-5xl font-bold text-black"><i>03</i></h2>
+                </div>
+                <div class="flex flex-col gap-2">
+                    <h2 class="text-3xl font-bold">Music</h2>
+                    <p>
+                        Beats in the blood. Bass in the dark. Sounds that keep the shadow alive, night after night.
+                    </p>
+                   <a class="text-red-400" href="">Explore Music -></a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer class="bg-black flex flex-col p-8 text-center border-t-4 border-t-red-700">
+        <h1 class="font-bold text-2xl text-red-900 cursor-pointer shadow-pulse"> AHKNS</h1>
+        <p class="font-semibold text-1xl text-red-700 cursor-pointer animate-pulse">MADE IN PAKISTAN </p>
+
+    </footer>
+
+
+
+
+
+
+
+
+    <script src="./script.js"></script>
+</body>
+</html>

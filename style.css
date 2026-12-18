@@ -1,0 +1,5 @@
+        @keyframes shadowPulse {
+            0%, 100% { text-shadow: 0 0 4px #e11d48; }
+            50% { text-shadow: 0 0 18px #e11d48, 0 0 30px #be123c; }
+        }
+        .shadow-pulse { animation: shadowPulse 2s ease-in-out infinite; }
